@@ -1,0 +1,16 @@
+123
+3.14
+Hello World
+-456
+0.001
+Тестовая строка
+Lorem ipsum dolor sit amet
+45
+Пример
+3.1415
+consectetur adipiscing
+-0.001
+тестовое задание
+100500
+not_a_number
+@#$%

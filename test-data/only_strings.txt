@@ -1,0 +1,9 @@
+One
+Two
+Three
+Lorem ipsum dolor sit amet
+Нормальная форма числа с плавающей запятой
+Пример
+Long
+consectetur adipiscing
+тестовое задание
